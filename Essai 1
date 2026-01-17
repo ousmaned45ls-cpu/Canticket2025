@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Réservation Billets – Finale CAN 2025</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0b6623, #c1272d);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: 40px auto;
+      background: rgba(0,0,0,0.25);
+      border-radius: 16px;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    .match {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 15px 0;
+    }
+
+    .info {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    .price {
+      font-size: 26px;
+      font-weight: bold;
+      margin: 20px 0;
+      color: #ffd700;
+    }
+
+    .btn {
+      display: block;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      padding: 15px;
+      border-radius: 10px;
+      font-weight: bold;
+      margin: 25px 0;
+    }
+
+    .btn:hover {
+      background: #1ebe5d;
+    }
+
+    .footer {
+      font-size: 12px;
+      opacity: 0.8;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Finale CAN 2025</h1>
+
+    <div class="match">
+      Maroc 🇲🇦 vs Sénégal 🇸🇳
+    </div>
+
+    <div class="info">📍 Stade : Abidjan</div>
+    <div class="info">📅 Date : Février 2025</div>
+    <div class="info">🎟 Catégorie : CAT 3</div>
+
+    <div class="price">Prix : 150 €</div>
+
+    <a class="btn" 
+       href="https://wa.me/33762260544?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20place%20CAT%203%20pour%20la%20finale%20CAN%202025%20Maroc%20vs%20S%C3%A9n%C3%A9gal."
+       target="_blank">
+      📲 Réserver via WhatsApp
+    </a>
+
+    <div class="footer">
+      Site indépendant – Réservation uniquement – Paiement discuté par message
+    </div>
+  </div>
+</body>
+</html>
